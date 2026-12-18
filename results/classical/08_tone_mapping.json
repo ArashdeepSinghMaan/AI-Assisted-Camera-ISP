@@ -1,0 +1,292 @@
+{
+ "rows": [
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 0,
+   "method": "clip",
+   "clipped_pct": 0.17242431640625,
+   "mean_display_luma": 0.4419640898704529,
+   "ssim_vs_reference_exposure": 1.0000001192092896
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 0,
+   "method": "reinhard",
+   "clipped_pct": 17.815017700195312,
+   "mean_display_luma": 0.5369280576705933,
+   "ssim_vs_reference_exposure": 0.909905731678009
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 0,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.35696476697921753,
+   "ssim_vs_reference_exposure": 0.9561245441436768
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 1,
+   "method": "clip",
+   "clipped_pct": 42.156982421875,
+   "mean_display_luma": 0.5765972137451172,
+   "ssim_vs_reference_exposure": 0.8855739235877991
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 1,
+   "method": "reinhard",
+   "clipped_pct": 18.96209716796875,
+   "mean_display_luma": 0.5441755056381226,
+   "ssim_vs_reference_exposure": 0.8980958461761475
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 1,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.4550960063934326,
+   "ssim_vs_reference_exposure": 0.9665808081626892
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 2,
+   "method": "clip",
+   "clipped_pct": 61.855316162109375,
+   "mean_display_luma": 0.659335732460022,
+   "ssim_vs_reference_exposure": 0.7103097438812256
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 2,
+   "method": "reinhard",
+   "clipped_pct": 19.986343383789062,
+   "mean_display_luma": 0.5511476993560791,
+   "ssim_vs_reference_exposure": 0.886620283126831
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 2,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.5548387765884399,
+   "ssim_vs_reference_exposure": 0.8877084851264954
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 3,
+   "method": "clip",
+   "clipped_pct": 71.30928039550781,
+   "mean_display_luma": 0.7211638689041138,
+   "ssim_vs_reference_exposure": 0.5756703019142151
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 3,
+   "method": "reinhard",
+   "clipped_pct": 20.844650268554688,
+   "mean_display_luma": 0.5579243898391724,
+   "ssim_vs_reference_exposure": 0.8752792477607727
+  },
+  {
+   "scene": "astronaut",
+   "overexposure_stops": 3,
+   "method": "filmic",
+   "clipped_pct": 18.584823608398438,
+   "mean_display_luma": 0.6461159586906433,
+   "ssim_vs_reference_exposure": 0.7718700766563416
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 0,
+   "method": "clip",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.46002209186553955,
+   "ssim_vs_reference_exposure": 0.9999999403953552
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 0,
+   "method": "reinhard",
+   "clipped_pct": 1.4441964285714286,
+   "mean_display_luma": 0.5511890649795532,
+   "ssim_vs_reference_exposure": 0.9474008679389954
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 0,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.38730475306510925,
+   "ssim_vs_reference_exposure": 0.9665300250053406
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 1,
+   "method": "clip",
+   "clipped_pct": 7.496279761904762,
+   "mean_display_luma": 0.6319259405136108,
+   "ssim_vs_reference_exposure": 0.9197044372558594
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 1,
+   "method": "reinhard",
+   "clipped_pct": 1.4441964285714286,
+   "mean_display_luma": 0.5512351393699646,
+   "ssim_vs_reference_exposure": 0.9473983645439148
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 1,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.5091648101806641,
+   "ssim_vs_reference_exposure": 0.9806151390075684
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 2,
+   "method": "clip",
+   "clipped_pct": 68.25446428571429,
+   "mean_display_luma": 0.8165788650512695,
+   "ssim_vs_reference_exposure": 0.6896187663078308
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 2,
+   "method": "reinhard",
+   "clipped_pct": 1.4441964285714286,
+   "mean_display_luma": 0.5512582659721375,
+   "ssim_vs_reference_exposure": 0.9473969340324402
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 2,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.642116904258728,
+   "ssim_vs_reference_exposure": 0.9092416763305664
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 3,
+   "method": "clip",
+   "clipped_pct": 92.88764880952381,
+   "mean_display_luma": 0.9286137819290161,
+   "ssim_vs_reference_exposure": 0.4966573715209961
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 3,
+   "method": "reinhard",
+   "clipped_pct": 1.4441964285714286,
+   "mean_display_luma": 0.5512697696685791,
+   "ssim_vs_reference_exposure": 0.9473962187767029
+  },
+  {
+   "scene": "chelsea",
+   "overexposure_stops": 3,
+   "method": "filmic",
+   "clipped_pct": 0.000744047619047619,
+   "mean_display_luma": 0.7722108960151672,
+   "ssim_vs_reference_exposure": 0.8081545829772949
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 0,
+   "method": "clip",
+   "clipped_pct": 0.43125,
+   "mean_display_luma": 0.3874073624610901,
+   "ssim_vs_reference_exposure": 1.0
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 0,
+   "method": "reinhard",
+   "clipped_pct": 3.7387499999999996,
+   "mean_display_luma": 0.4487575590610504,
+   "ssim_vs_reference_exposure": 0.9640868306159973
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 0,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.31785210967063904,
+   "ssim_vs_reference_exposure": 0.9572681784629822
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 1,
+   "method": "clip",
+   "clipped_pct": 38.28458333333333,
+   "mean_display_luma": 0.5155227780342102,
+   "ssim_vs_reference_exposure": 0.8708456158638
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 1,
+   "method": "reinhard",
+   "clipped_pct": 3.7616666666666667,
+   "mean_display_luma": 0.44898223876953125,
+   "ssim_vs_reference_exposure": 0.9638423919677734
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 1,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.414995938539505,
+   "ssim_vs_reference_exposure": 0.9585301876068115
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 2,
+   "method": "clip",
+   "clipped_pct": 74.72541666666666,
+   "mean_display_luma": 0.6290227770805359,
+   "ssim_vs_reference_exposure": 0.6405410170555115
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 2,
+   "method": "reinhard",
+   "clipped_pct": 3.775,
+   "mean_display_luma": 0.4490956664085388,
+   "ssim_vs_reference_exposure": 0.9637188911437988
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 2,
+   "method": "filmic",
+   "clipped_pct": 0.0,
+   "mean_display_luma": 0.5204692482948303,
+   "ssim_vs_reference_exposure": 0.8434569835662842
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 3,
+   "method": "clip",
+   "clipped_pct": 80.78375,
+   "mean_display_luma": 0.7236227989196777,
+   "ssim_vs_reference_exposure": 0.4811190366744995
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 3,
+   "method": "reinhard",
+   "clipped_pct": 3.7804166666666665,
+   "mean_display_luma": 0.44915273785591125,
+   "ssim_vs_reference_exposure": 0.9636566042900085
+  },
+  {
+   "scene": "coffee",
+   "overexposure_stops": 3,
+   "method": "filmic",
+   "clipped_pct": 14.101250000000002,
+   "mean_display_luma": 0.6255794167518616,
+   "ssim_vs_reference_exposure": 0.6932246088981628
+  }
+ ]
+}

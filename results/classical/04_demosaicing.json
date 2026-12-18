@@ -1,0 +1,117 @@
+{
+ "protocol": "noise-free sRGB mosaic (GRBG) of native-resolution eval scenes; 8 px border excluded",
+ "per_scene": [
+  {
+   "scene": "astronaut",
+   "method": "bilinear",
+   "psnr": 30.52098973087964,
+   "ssim": 0.9438182711601257,
+   "deltaE2000_mean": 2.431285858154297
+  },
+  {
+   "scene": "astronaut",
+   "method": "malvar",
+   "psnr": 34.56547872136057,
+   "ssim": 0.9663510322570801,
+   "deltaE2000_mean": 1.8470394611358643
+  },
+  {
+   "scene": "astronaut",
+   "method": "opencv",
+   "psnr": 30.52101072518584,
+   "ssim": 0.9438170790672302,
+   "deltaE2000_mean": 2.4312803745269775
+  },
+  {
+   "scene": "astronaut",
+   "method": "opencv_ea",
+   "psnr": 30.644589847972977,
+   "ssim": 0.9440769553184509,
+   "deltaE2000_mean": 2.539236068725586
+  },
+  {
+   "scene": "astronaut",
+   "method": "opencv_vng",
+   "psnr": 34.83140785008815,
+   "ssim": 0.97093266248703,
+   "deltaE2000_mean": 1.7926026582717896
+  },
+  {
+   "scene": "chelsea",
+   "method": "bilinear",
+   "psnr": 33.93061293489113,
+   "ssim": 0.9277494549751282,
+   "deltaE2000_mean": 1.9516377449035645
+  },
+  {
+   "scene": "chelsea",
+   "method": "malvar",
+   "psnr": 38.35610541206909,
+   "ssim": 0.9757660031318665,
+   "deltaE2000_mean": 1.3120251893997192
+  },
+  {
+   "scene": "chelsea",
+   "method": "opencv",
+   "psnr": 33.93060218794276,
+   "ssim": 0.9277487397193909,
+   "deltaE2000_mean": 1.9516617059707642
+  },
+  {
+   "scene": "chelsea",
+   "method": "opencv_ea",
+   "psnr": 33.822668289697596,
+   "ssim": 0.9260510802268982,
+   "deltaE2000_mean": 2.0976295471191406
+  },
+  {
+   "scene": "chelsea",
+   "method": "opencv_vng",
+   "psnr": 38.27847050170177,
+   "ssim": 0.9739968180656433,
+   "deltaE2000_mean": 1.3369696140289307
+  },
+  {
+   "scene": "coffee",
+   "method": "bilinear",
+   "psnr": 29.42741613518169,
+   "ssim": 0.8935408592224121,
+   "deltaE2000_mean": 2.2882587909698486
+  },
+  {
+   "scene": "coffee",
+   "method": "malvar",
+   "psnr": 33.13796422189506,
+   "ssim": 0.9488723874092102,
+   "deltaE2000_mean": 1.7264785766601562
+  },
+  {
+   "scene": "coffee",
+   "method": "opencv",
+   "psnr": 29.42742415638338,
+   "ssim": 0.8935408592224121,
+   "deltaE2000_mean": 2.288309097290039
+  },
+  {
+   "scene": "coffee",
+   "method": "opencv_ea",
+   "psnr": 29.43374985178785,
+   "ssim": 0.8925402760505676,
+   "deltaE2000_mean": 2.327069044113159
+  },
+  {
+   "scene": "coffee",
+   "method": "opencv_vng",
+   "psnr": 33.71403342601874,
+   "ssim": 0.9563342928886414,
+   "deltaE2000_mean": 1.5826151371002197
+  }
+ ],
+ "runtime_ms_3264x2448": {
+  "bilinear": 101.47842833335592,
+  "malvar": 205.47933333333881,
+  "opencv": 87.87953499999428,
+  "opencv_ea": 87.51688466668384,
+  "opencv_vng": 129.0090773333077
+ }
+}

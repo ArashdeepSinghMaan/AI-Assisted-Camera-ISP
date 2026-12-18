@@ -1,0 +1,30 @@
+{
+ "protocol": "10 scenes x 6 illuminants, ISO100, angular error (deg) of estimated camera-RGB illuminant vs ground-truth .wp",
+ "n": 60,
+ "summary": {
+  "gray_world": {
+   "mean": 8.26004402261292,
+   "median": 8.05704968122274,
+   "worst25_mean": 15.305591471927475,
+   "max": 21.551279877570387
+  },
+  "white_patch": {
+   "mean": 4.425046582080168,
+   "median": 3.074585875634077,
+   "worst25_mean": 9.23518673942915,
+   "max": 11.600140133970896
+  },
+  "shades_of_gray": {
+   "mean": 4.635360646855939,
+   "median": 4.1853930486465964,
+   "worst25_mean": 8.69384545910167,
+   "max": 11.523941655692935
+  },
+  "gray_edge": {
+   "mean": 5.577081844354221,
+   "median": 4.754690505791087,
+   "worst25_mean": 9.671185766468898,
+   "max": 12.057915034896414
+  }
+ }
+}

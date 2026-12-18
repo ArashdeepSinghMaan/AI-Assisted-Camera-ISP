@@ -1,0 +1,235 @@
+{
+ "config": "BLC -> noise-aware DPC -> radial LSC -> Malvar -> metadata WB -> metadata CCM -> sRGB -> adaptive NLM (YCbCr)",
+ "frames": [
+  {
+   "frame": "frame_001",
+   "scene": "astronaut",
+   "iso": 100,
+   "illuminant": "cloudy",
+   "psnr": 40.56072003882961,
+   "ssim": 0.920194149017334,
+   "deltaE2000_mean": 1.2566858530044556,
+   "total_ms": 14218.623117000334
+  },
+  {
+   "frame": "frame_002",
+   "scene": "astronaut",
+   "iso": 400,
+   "illuminant": "tungsten",
+   "psnr": 35.55317823177712,
+   "ssim": 0.8637857437133789,
+   "deltaE2000_mean": 2.0370709896087646,
+   "total_ms": 15024.284499000032
+  },
+  {
+   "frame": "frame_003",
+   "scene": "astronaut",
+   "iso": 1600,
+   "illuminant": "fluorescent",
+   "psnr": 30.274695051026825,
+   "ssim": 0.8062615394592285,
+   "deltaE2000_mean": 3.293519973754883,
+   "total_ms": 12802.800421000029
+  },
+  {
+   "frame": "frame_004",
+   "scene": "astronaut",
+   "iso": 6400,
+   "illuminant": "shade",
+   "psnr": 23.867799962689972,
+   "ssim": 0.6738513112068176,
+   "deltaE2000_mean": 6.602688789367676,
+   "total_ms": 11587.243017000446
+  },
+  {
+   "frame": "frame_005",
+   "scene": "chelsea",
+   "iso": 100,
+   "illuminant": "fluorescent",
+   "psnr": 43.35721185918849,
+   "ssim": 0.9792606234550476,
+   "deltaE2000_mean": 0.8898308873176575,
+   "total_ms": 13282.07860800012
+  },
+  {
+   "frame": "frame_006",
+   "scene": "chelsea",
+   "iso": 400,
+   "illuminant": "shade",
+   "psnr": 41.86155818413014,
+   "ssim": 0.9726280570030212,
+   "deltaE2000_mean": 1.0619683265686035,
+   "total_ms": 12274.600180000107
+  },
+  {
+   "frame": "frame_007",
+   "scene": "chelsea",
+   "iso": 1600,
+   "illuminant": "sunset",
+   "psnr": 34.03540812070483,
+   "ssim": 0.9274715781211853,
+   "deltaE2000_mean": 2.745816230773926,
+   "total_ms": 12037.01882099972
+  },
+  {
+   "frame": "frame_008",
+   "scene": "chelsea",
+   "iso": 6400,
+   "illuminant": "daylight",
+   "psnr": 28.53804682928859,
+   "ssim": 0.7520387768745422,
+   "deltaE2000_mean": 5.430899620056152,
+   "total_ms": 11199.969509000312
+  },
+  {
+   "frame": "frame_009",
+   "scene": "coffee",
+   "iso": 100,
+   "illuminant": "sunset",
+   "psnr": 38.804067032324596,
+   "ssim": 0.9435572624206543,
+   "deltaE2000_mean": 1.1950057744979858,
+   "total_ms": 13175.99096000049
+  },
+  {
+   "frame": "frame_010",
+   "scene": "coffee",
+   "iso": 400,
+   "illuminant": "daylight",
+   "psnr": 37.01460994312355,
+   "ssim": 0.9248828887939453,
+   "deltaE2000_mean": 1.468071699142456,
+   "total_ms": 10883.436731000074
+  },
+  {
+   "frame": "frame_011",
+   "scene": "coffee",
+   "iso": 1600,
+   "illuminant": "cloudy",
+   "psnr": 32.201105996053265,
+   "ssim": 0.8648253083229065,
+   "deltaE2000_mean": 2.5737528800964355,
+   "total_ms": 10138.421641999685
+  },
+  {
+   "frame": "frame_012",
+   "scene": "coffee",
+   "iso": 6400,
+   "illuminant": "tungsten",
+   "psnr": 21.61193138728091,
+   "ssim": 0.674855649471283,
+   "deltaE2000_mean": 10.503545761108398,
+   "total_ms": 10622.365461000072
+  }
+ ],
+ "mean_stage_ms_3264x2448": {
+  "black_level": 23.433680250017613,
+  "dead_pixel": 163.31852875002065,
+  "lens_shading": 52.58274233337564,
+  "demosaic": 360.7164114166797,
+  "white_balance": 22.86056099999693,
+  "color_correction": 57.285285749950766,
+  "tone_gamma": 486.93550625004417,
+  "denoise": 11103.436698083366
+ },
+ "ablation": [
+  {
+   "frame": "frame_001",
+   "iso": 100.0,
+   "variant": "full_pipeline",
+   "psnr": 40.56072003882961,
+   "deltaE2000_mean": 1.2566858530044556
+  },
+  {
+   "frame": "frame_001",
+   "iso": 100.0,
+   "variant": "no_dead_pixel_correction",
+   "psnr": 37.304534924912524,
+   "deltaE2000_mean": 1.2848608493804932
+  },
+  {
+   "frame": "frame_001",
+   "iso": 100.0,
+   "variant": "no_lens_shading_correction",
+   "psnr": 29.239230207067667,
+   "deltaE2000_mean": 2.59956693649292
+  },
+  {
+   "frame": "frame_001",
+   "iso": 100.0,
+   "variant": "bilinear_demosaic",
+   "psnr": 40.556651813679224,
+   "deltaE2000_mean": 1.2333245277404785
+  },
+  {
+   "frame": "frame_001",
+   "iso": 100.0,
+   "variant": "gray_world_wb_instead_of_metadata",
+   "psnr": 22.585229497607866,
+   "deltaE2000_mean": 10.350774765014648
+  },
+  {
+   "frame": "frame_001",
+   "iso": 100.0,
+   "variant": "no_color_correction",
+   "psnr": 25.996406776111556,
+   "deltaE2000_mean": 4.054416656494141
+  },
+  {
+   "frame": "frame_001",
+   "iso": 100.0,
+   "variant": "no_denoise",
+   "psnr": 35.190110843882735,
+   "deltaE2000_mean": 2.27663516998291
+  },
+  {
+   "frame": "frame_003",
+   "iso": 1600.0,
+   "variant": "full_pipeline",
+   "psnr": 30.274695051026825,
+   "deltaE2000_mean": 3.293519973754883
+  },
+  {
+   "frame": "frame_003",
+   "iso": 1600.0,
+   "variant": "no_dead_pixel_correction",
+   "psnr": 30.01266010784385,
+   "deltaE2000_mean": 3.3075332641601562
+  },
+  {
+   "frame": "frame_003",
+   "iso": 1600.0,
+   "variant": "no_lens_shading_correction",
+   "psnr": 26.897213382965916,
+   "deltaE2000_mean": 4.290883541107178
+  },
+  {
+   "frame": "frame_003",
+   "iso": 1600.0,
+   "variant": "bilinear_demosaic",
+   "psnr": 30.623961368506187,
+   "deltaE2000_mean": 3.0662009716033936
+  },
+  {
+   "frame": "frame_003",
+   "iso": 1600.0,
+   "variant": "gray_world_wb_instead_of_metadata",
+   "psnr": 22.451724002911803,
+   "deltaE2000_mean": 11.4342041015625
+  },
+  {
+   "frame": "frame_003",
+   "iso": 1600.0,
+   "variant": "no_color_correction",
+   "psnr": 25.408724321421676,
+   "deltaE2000_mean": 4.847012042999268
+  },
+  {
+   "frame": "frame_003",
+   "iso": 1600.0,
+   "variant": "no_denoise",
+   "psnr": 22.30318000591605,
+   "deltaE2000_mean": 9.505074501037598
+  }
+ ]
+}

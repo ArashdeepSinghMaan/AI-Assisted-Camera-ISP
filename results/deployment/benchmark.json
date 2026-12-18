@@ -1,0 +1,134 @@
+{
+ "hardware": {
+  "cpu": "x86_64",
+  "cores": 2,
+  "gpu": null,
+  "onnxruntime_provider": "CPUExecutionProvider",
+  "threads": 2
+ },
+ "model_size_kb": {
+  "fp32_onnx": 229.4140625,
+  "int8_onnx": 75.42578125
+ },
+ "latency_median": {
+  "512x512": {
+   "pytorch_eager_fp32_ms": 245.96806049999032,
+   "onnxruntime_fp32_ms": 138.96187950012973,
+   "onnxruntime_int8_ms": 71.32625499991718
+  },
+  "3264x2448_tiled512_overlap16": {
+   "pytorch_eager_fp32_ms": 8183.905780000032,
+   "onnxruntime_fp32_ms": 4812.448778000089,
+   "onnxruntime_int8_ms": 2386.561292999886
+  },
+  "tiling_max_abs_diff_vs_whole": 0.0
+ },
+ "quality": [
+  {
+   "iso": 100,
+   "scene": "astronaut",
+   "psnr_pytorch": 29.36884051616491,
+   "psnr_onnx_fp32": 29.368840812609033,
+   "psnr_onnx_int8": 29.20951247919347,
+   "max_abs_diff_fp32_vs_pytorch": 4.172325134277344e-07
+  },
+  {
+   "iso": 100,
+   "scene": "chelsea",
+   "psnr_pytorch": 35.561146686353084,
+   "psnr_onnx_fp32": 35.56114673915535,
+   "psnr_onnx_int8": 35.43149550990359,
+   "max_abs_diff_fp32_vs_pytorch": 3.8743019104003906e-07
+  },
+  {
+   "iso": 100,
+   "scene": "coffee",
+   "psnr_pytorch": 29.008209546357474,
+   "psnr_onnx_fp32": 29.00820977969221,
+   "psnr_onnx_int8": 28.96959203456056,
+   "max_abs_diff_fp32_vs_pytorch": 4.470348358154297e-07
+  },
+  {
+   "iso": 400,
+   "scene": "astronaut",
+   "psnr_pytorch": 28.268855114902344,
+   "psnr_onnx_fp32": 28.26885533242673,
+   "psnr_onnx_int8": 28.221283621483124,
+   "max_abs_diff_fp32_vs_pytorch": 3.8743019104003906e-07
+  },
+  {
+   "iso": 400,
+   "scene": "chelsea",
+   "psnr_pytorch": 33.68148451817373,
+   "psnr_onnx_fp32": 33.6814845561646,
+   "psnr_onnx_int8": 33.59168667976895,
+   "max_abs_diff_fp32_vs_pytorch": 3.129243850708008e-07
+  },
+  {
+   "iso": 400,
+   "scene": "coffee",
+   "psnr_pytorch": 28.176727408582536,
+   "psnr_onnx_fp32": 28.176727575406577,
+   "psnr_onnx_int8": 28.146351325453615,
+   "max_abs_diff_fp32_vs_pytorch": 3.8743019104003906e-07
+  },
+  {
+   "iso": 1600,
+   "scene": "astronaut",
+   "psnr_pytorch": 24.849576987239974,
+   "psnr_onnx_fp32": 24.849577332532185,
+   "psnr_onnx_int8": 24.790054639444396,
+   "max_abs_diff_fp32_vs_pytorch": 4.76837158203125e-07
+  },
+  {
+   "iso": 1600,
+   "scene": "chelsea",
+   "psnr_pytorch": 30.548722242165734,
+   "psnr_onnx_fp32": 30.5487224525711,
+   "psnr_onnx_int8": 30.478322782895503,
+   "max_abs_diff_fp32_vs_pytorch": 3.5762786865234375e-07
+  },
+  {
+   "iso": 1600,
+   "scene": "coffee",
+   "psnr_pytorch": 25.086395079933492,
+   "psnr_onnx_fp32": 25.08639572691052,
+   "psnr_onnx_int8": 25.023095838624187,
+   "max_abs_diff_fp32_vs_pytorch": 5.066394805908203e-07
+  },
+  {
+   "iso": 6400,
+   "scene": "astronaut",
+   "psnr_pytorch": 23.34294493714161,
+   "psnr_onnx_fp32": 23.34294523181712,
+   "psnr_onnx_int8": 23.260289296099383,
+   "max_abs_diff_fp32_vs_pytorch": 1.1324882507324219e-06
+  },
+  {
+   "iso": 6400,
+   "scene": "chelsea",
+   "psnr_pytorch": 27.256705607768687,
+   "psnr_onnx_fp32": 27.25670624126222,
+   "psnr_onnx_int8": 27.132414779277983,
+   "max_abs_diff_fp32_vs_pytorch": 9.238719940185547e-07
+  },
+  {
+   "iso": 6400,
+   "scene": "coffee",
+   "psnr_pytorch": 22.686693240911325,
+   "psnr_onnx_fp32": 22.686694774035487,
+   "psnr_onnx_int8": 22.541174818091847,
+   "max_abs_diff_fp32_vs_pytorch": 1.2516975402832031e-06
+  }
+ ],
+ "mean_psnr": {
+  "psnr_pytorch": 28.153025157141244,
+  "psnr_onnx_fp32": 28.153025546215265,
+  "psnr_onnx_int8": 28.06627281706638
+ },
+ "not_measured": [
+  "FP16 (no GPU/NPU)",
+  "TensorRT (no NVIDIA GPU)",
+  "C++ runtime"
+ ]
+}

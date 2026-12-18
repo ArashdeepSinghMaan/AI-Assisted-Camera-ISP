@@ -1,0 +1,88 @@
+{
+ "rows": [
+  {
+   "scene": "astronaut",
+   "amount": 0.0,
+   "psnr": 28.888587357865298,
+   "ssim": 0.893012523651123,
+   "laplacian_energy_ratio_vs_gt": 0.8195157745876157
+  },
+  {
+   "scene": "astronaut",
+   "amount": 0.3,
+   "psnr": 28.423842745997877,
+   "ssim": 0.8892220854759216,
+   "laplacian_energy_ratio_vs_gt": 0.9846212639020522
+  },
+  {
+   "scene": "astronaut",
+   "amount": 0.6,
+   "psnr": 27.728666807532004,
+   "ssim": 0.8821909427642822,
+   "laplacian_energy_ratio_vs_gt": 1.1481381454174335
+  },
+  {
+   "scene": "astronaut",
+   "amount": 1.0,
+   "psnr": 26.649452931167023,
+   "ssim": 0.8696653246879578,
+   "laplacian_energy_ratio_vs_gt": 1.362461624250041
+  },
+  {
+   "scene": "chelsea",
+   "amount": 0.0,
+   "psnr": 33.40055540042319,
+   "ssim": 0.9436939358711243,
+   "laplacian_energy_ratio_vs_gt": 0.779009782868435
+  },
+  {
+   "scene": "chelsea",
+   "amount": 0.3,
+   "psnr": 32.57558019379842,
+   "ssim": 0.9387803077697754,
+   "laplacian_energy_ratio_vs_gt": 0.9485519218092401
+  },
+  {
+   "scene": "chelsea",
+   "amount": 0.6,
+   "psnr": 31.497011366480628,
+   "ssim": 0.9286937713623047,
+   "laplacian_energy_ratio_vs_gt": 1.124523348414846
+  },
+  {
+   "scene": "chelsea",
+   "amount": 1.0,
+   "psnr": 29.968546289641957,
+   "ssim": 0.9103310108184814,
+   "laplacian_energy_ratio_vs_gt": 1.3643156125157165
+  },
+  {
+   "scene": "coffee",
+   "amount": 0.0,
+   "psnr": 27.01576407569558,
+   "ssim": 0.8715713620185852,
+   "laplacian_energy_ratio_vs_gt": 0.7010900277269918
+  },
+  {
+   "scene": "coffee",
+   "amount": 0.3,
+   "psnr": 26.635500541877207,
+   "ssim": 0.8685588240623474,
+   "laplacian_energy_ratio_vs_gt": 0.868595818478211
+  },
+  {
+   "scene": "coffee",
+   "amount": 0.6,
+   "psnr": 26.07827608623655,
+   "ssim": 0.8603982329368591,
+   "laplacian_energy_ratio_vs_gt": 1.036189063160723
+  },
+  {
+   "scene": "coffee",
+   "amount": 1.0,
+   "psnr": 25.173342236539145,
+   "ssim": 0.8446741700172424,
+   "laplacian_energy_ratio_vs_gt": 1.2586041176876468
+  }
+ ]
+}

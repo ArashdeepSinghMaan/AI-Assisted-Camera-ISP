@@ -1,0 +1,131 @@
+{
+ "frames_validated": 12,
+ "mean_read_ms": 14.3673394999837,
+ "frames": [
+  {
+   "frame": "frame_001",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 60,
+   "max": 1023
+  },
+  {
+   "frame": "frame_002",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 52,
+   "max": 1023
+  },
+  {
+   "frame": "frame_003",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 22,
+   "max": 1023
+  },
+  {
+   "frame": "frame_004",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 0,
+   "max": 1023
+  },
+  {
+   "frame": "frame_005",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 61,
+   "max": 1023
+  },
+  {
+   "frame": "frame_006",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 56,
+   "max": 1023
+  },
+  {
+   "frame": "frame_007",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 26,
+   "max": 1023
+  },
+  {
+   "frame": "frame_008",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 0,
+   "max": 1023
+  },
+  {
+   "frame": "frame_009",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 60,
+   "max": 1023
+  },
+  {
+   "frame": "frame_010",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 54,
+   "max": 1023
+  },
+  {
+   "frame": "frame_011",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 26,
+   "max": 1023
+  },
+  {
+   "frame": "frame_012",
+   "shape": [
+    2448,
+    3264
+   ],
+   "dtype": "uint16",
+   "min": 0,
+   "max": 1023
+  }
+ ],
+ "negative_tests": {
+  "wrong_shape": "rejected: shape (10, 10) != (2448, 3264)",
+  "wrong_dtype": "rejected: dtype float32 != uint16",
+  "over_bit_depth": "rejected: max sample 2000 exceeds 10-bit range"
+ }
+}
